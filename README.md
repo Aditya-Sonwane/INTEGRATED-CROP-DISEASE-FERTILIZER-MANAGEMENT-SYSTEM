@@ -1,4 +1,4 @@
-# Project Name
+# INTEGRATED CROP-DISEASE-FERTILIZER MANAGEMENT SYSTEM
 
 A full-stack app with a React frontend, a Node/Express API (auth + data), and a
 Python ML service (crop recommendation, fertilizer suggestion, plant disease
