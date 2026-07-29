@@ -14,6 +14,48 @@ frontend  --->  backend/api         (Node/Express + MongoDB)
 The frontend calls both backend services directly — they are independent and
 do not call each other.
 
+---
+
+## User Interface & Screenshots
+
+### 1. Authentication & Onboarding
+
+| Login Page | Sign Up Page |
+| :---: | :---: |
+| ![Login Page](assets/login.png) | ![Sign Up Page](assets/signup.png) |
+
+---
+
+### 2. Main Portal
+
+| Home Page | Dashboard | Contact Us |
+| :---: | :---: | :---: |
+| ![Home Page](assets/home.png) | ![Dashboard Page](assets/dashboard.png) | ![Contact Us Page](assets/contact_us.png) |
+
+---
+
+### 3. Smart Agriculture Tools & Results
+
+#### Crop Recommendation
+
+| Input Form | Model Output & Analysis |
+| :---: | :---: |
+| ![Crop UI](assets/crop_ui.png) | ![Crop Result](assets/crop_result.png) |
+
+#### Fertilizer Suggestion
+
+| Input Form | Fertilizer Plan |
+| :---: | :---: |
+| ![Fertilizer UI](assets/fertilizer_ui.png) | ![Fertilizer Result](assets/fertilizer_result.png) |
+
+#### Plant Disease Detection
+
+| Image Upload | Diagnostic Report |
+| :---: | :---: |
+| ![Disease UI](assets/disease_ui.png) | ![Disease Result](assets/disease_result.png) |
+
+---
+
 ## Prerequisites
 
 - Node.js 18+
