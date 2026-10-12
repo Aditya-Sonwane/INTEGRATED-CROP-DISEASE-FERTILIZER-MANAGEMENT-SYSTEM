@@ -67,7 +67,7 @@ do not call each other.
 ```bash
 cd backend/api
 npm install
-cp .env.example .env   # fill in your local Mongo URI + JWT secret
+cp .env.example .env   
 npm start
 ```
 
